@@ -1,0 +1,14 @@
+name = "shoola"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+
+[assets]
+directory = "./public"
+
+[[durable_objects.bindings]]
+name = "FLAME"
+class_name = "Flame"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Flame"]
